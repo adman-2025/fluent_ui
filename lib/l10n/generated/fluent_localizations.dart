@@ -244,7 +244,6 @@ abstract class FluentLocalizations {
     Locale('pl'),
     Locale('ps'),
     Locale('pt'),
-    Locale('pt', 'BR'),
     Locale('pt', 'PT'),
     Locale('ro'),
     Locale('ru'),
@@ -1539,8 +1538,6 @@ FluentLocalizations lookupFluentLocalizations(Locale locale) {
     case 'pt':
       {
         switch (locale.countryCode) {
-          case 'BR':
-            return FluentLocalizationsPtBr();
           case 'PT':
             return FluentLocalizationsPtPt();
         }
